@@ -1,0 +1,8 @@
+{"ticket_id": "TKT-20261018144616", "customer": "Unknown", "issue": "Customer's account was charged 5000 BDT but no order was placed. Customer wants to speak with a manager.", "status": "Open", "created_at": "2026-10-18T14:46:16.767059"}
+{"ticket_id": "TKT-20261018145045", "customer": "Unknown", "issue": "Customer's account was charged 5000 BDT but no order was placed. Customer is very upset and wants to speak with a manager.", "status": "Open", "created_at": "2026-10-18T14:50:45.643016"}
+{"ticket_id": "TKT-20261018145657", "customer": "Unknown", "issue": "টাকা কেটে নিয়েছে কিন্তু অর্ডার হয়নি (5000 BDT)", "status": "Open", "created_at": "2026-10-18T14:56:57.470198"}
+{"ticket_id": "TKT-20261019094642", "customer": "Unknown", "issue": "Customer's money was deducted from their account, but the order was not placed/received.", "status": "Open", "created_at": "2026-10-19T09:46:42.791720"}
+{"ticket_id": "TKT-20261019101105", "customer": "Unknown", "issue": "Customer wants to talk to a human agent.", "status": "Open", "created_at": "2026-10-19T10:11:05.234605"}
+{"ticket_id": "TKT-20261019101130", "customer": "Unknown", "issue": "Customer paid for the order but has not received the delivery yet.", "status": "Open", "created_at": "2026-10-19T10:11:30.687040"}
+{"ticket_id": "TKT-20261019102701", "customer": "Unknown", "issue": "Customer requested a support ticket directly.", "status": "Open", "created_at": "2026-10-19T10:27:01.960716"}
+{"ticket_id": "TKT-20261019140527", "customer": "Unknown", "issue": "Customer wants to cancel the order. Phone: 01700000000", "status": "Open", "created_at": "2026-10-19T14:05:27.173193"}

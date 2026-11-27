@@ -1,0 +1,66 @@
+{
+  "orders": {
+    "ORD-101": {
+      "customer": "Rahim",
+      "status": "Delivered",
+      "item": "T-Shirt",
+      "date": "2023-10-20"
+    },
+    "ORD-102": {
+      "customer": "Karim",
+      "status": "Out for Delivery",
+      "item": "Shoes",
+      "date": "2023-10-25"
+    },
+    "ORD-103": {
+      "customer": "Sultana",
+      "status": "Processing",
+      "item": "Mobile Phone",
+      "date": "2023-10-26"
+    }
+  },
+  "products": [
+    {
+      "id": "P1",
+      "name": "Running Shoes",
+      "category": "Shoes",
+      "price": 1500,
+      "stock": true
+    },
+    {
+      "id": "P2",
+      "name": "Formal Leather Shoes",
+      "category": "Shoes",
+      "price": 2500,
+      "stock": true
+    },
+    {
+      "id": "P3",
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 500,
+      "stock": true
+    },
+    {
+      "id": "P4",
+      "name": "Smartphone",
+      "category": "Electronics",
+      "price": 15000,
+      "stock": false
+    },
+    {
+      "id": "P5",
+      "name": "Television",
+      "category": "Electronics",
+      "price": 25000,
+      "stock": true
+    },
+    {
+      "id": "P6",
+      "name": "Book",
+      "category": "Books",
+      "price": 250,
+      "stock": true
+    }
+  ]
+}
